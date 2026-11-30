@@ -551,6 +551,7 @@ function decode8(code){
   const years=legacyYears[yearLetter]||[];
   const matchingDigit=legacyYearToNumericDigit[yearLetter];
 
+  const validDate=years.some(y=>dayOfYearToDate(y,day));
   const possibleDates=years.map(y=>{
     const date=dayOfYearToDate(y,day);
     return date||`${y} — invalid day ${dayStr}`;
@@ -563,9 +564,9 @@ function decode8(code){
     field("Year letter",`${yearLetter}${years.length?` = ${years.join(" / ")}`:" = unknown"}`),
     field("Matching numeric 6-character year digit",matchingDigit?`${yearLetter} ↔ ${matchingDigit}`:"Unknown"),
     field("Possible production dates",possibleDates||"Year mapping not yet available")
-  ],country?"observed":"unknown",
-    country?"Legacy format recognized":"Legacy factory code unknown",
-    "The final year letter does not identify the decade by itself. Use the model and production era to choose the correct year."
+  ],!validDate?"unknown":country?"observed":"unknown",
+    !validDate?"Invalid day of year":country?"Legacy format recognized":"Legacy factory code unknown",
+    !validDate?"This day number is invalid for every candidate year in the current mapping. Check the complete case-back code; no valid production date has been decoded.":"The final year letter does not identify the decade by itself. Use the model and production era to choose the correct year."
   );
 }
 
@@ -588,9 +589,11 @@ function decode11(code){
   ];
   if(prod)items.push(field("Evidence",prod.detail));
 
-  showResult(code,items,prod?(prod.confidence==="Confirmed"?"confirmed":"observed"):"unknown",
-    prod?prod.confidence:"Production code unknown",
-    prod
+  showResult(code,items,!date?"unknown":prod?(prod.confidence==="Confirmed"?"confirmed":"observed"):"unknown",
+    !date?"Invalid day of year":prod?prod.confidence:"Production code unknown",
+    !date
+      ?`${year} accepts day numbers 001 through ${dayOfYearToDate(year,366)?"366":"365"}. Check the complete case-back code; no valid production date has been decoded.`
+      :prod
       ?"The production-code interpretation is based on documented examples, not an official Casio decoding guide."
       :"The date portion can be decoded, but this production-code character is not yet identified in the current evidence database."
   );
