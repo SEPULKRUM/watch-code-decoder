@@ -1,7 +1,7 @@
 {
   "source_repository": "SEPULKRUM/casio-watch-specs",
   "source_commit": "d0c1eaa65ae80d161882c09967dc371fa8f2a213",
-  "beta_source_commit": "1486da8e351336619c7c2a180b593eecd6a1d777",
+  "beta_source_commit": "22c403da6e6011abc478f1881d4a0e60d70db294",
   "destination": "https://sepulkrum.github.io/watch-code-decoder/prefixes/",
   "backup": "https://sepulkrum-casio-specs-beta.miniatureagave.chatgpt.site/",
   "individual_watch_identifiers": 30073,
