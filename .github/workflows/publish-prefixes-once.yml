@@ -1,0 +1,60 @@
+name: One-time validated prefixes publication
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Fetch exact validated research snapshot
+        env:
+          SOURCE_COMMIT: d0c1eaa65ae80d161882c09967dc371fa8f2a213
+        run: |
+          set -euo pipefail
+          base="https://raw.githubusercontent.com/SEPULKRUM/casio-watch-specs/${SOURCE_COMMIT}/data"
+          work="$(mktemp -d)"
+          for file in catalog.json search-index.json unified-models.csv watches.csv reconciliation-report.json; do
+            curl --fail --location --retry 3 --output "${work}/${file}" "${base}/${file}"
+          done
+          test "$(sha256sum "${work}/catalog.json" | cut -d' ' -f1)" = "a8dbdd9340d49cc65c559939a153d241f7bc3d3cbf50a7850816e67d80fd1ab0"
+          test "$(sha256sum "${work}/search-index.json" | cut -d' ' -f1)" = "2af35c99a5b40ec0c5b0dbbb53ce23162fea1b0c2917aced3cad2728a26fab47"
+          test "$(sha256sum "${work}/unified-models.csv" | cut -d' ' -f1)" = "fc67ccaab86ed14ad081fe4d638797eae72324c990c174f47f0635f1c37d0f6d"
+          test "$(sha256sum "${work}/watches.csv" | cut -d' ' -f1)" = "c67a758b00ab0896cb9efb1d5a823e4e5eec6dd5fcb5401d8df7649c4d25fa75"
+          test "$(sha256sum "${work}/reconciliation-report.json" | cut -d' ' -f1)" = "60f619c3e249c827f30c70302f008c702bcf2ae3ab481d923bc7e997531dc71f"
+          cp "${work}/reconciliation-report.json" prefixes/reconciliation-report.json
+          gzip -n -9 -c "${work}/catalog.json" > "${work}/catalog.json.gz"
+          split -b 600000 -d -a 2 "${work}/catalog.json.gz" "${work}/catalog.json.gz.part-"
+          cp "${work}/catalog.json.gz.part-00" prefixes/catalog.json.gz.part-00
+          cp "${work}/catalog.json.gz.part-01" prefixes/catalog.json.gz.part-01
+          gzip -n -9 -c "${work}/search-index.json" > prefixes/search-index.json.gz
+          gzip -n -9 -c "${work}/unified-models.csv" > prefixes/unified-models.csv.gz
+          gzip -n -9 -c "${work}/watches.csv" > prefixes/watches.csv.gz
+      - name: Validate publication scope and datasets
+        run: |
+          test "$(sha256sum index.html | cut -d' ' -f1)" = "52dabe150b5c24be2ee9102918c9a66cf55801074496e2370a0efbcbe355c248"
+          node prefixes/tests/dataset-loading.test.mjs
+          node prefixes/tests/gbx-sfj.test.mjs
+          node tests/legacy-six.test.cjs
+          node --check prefixes/app.mjs
+          jq empty prefixes/deployment-manifest.json prefixes/build-info.json prefixes/catalog.json prefixes/search-index.json
+          test "$(git diff --name-only | grep -v '^prefixes/' || true)" = ""
+          git diff --check
+      - name: Commit validated prefixes snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .prefixes-rebuild-request .github/workflows/publish-prefixes-once.yml
+          git add prefixes/
+          git commit -m "Publish archived GMW-B5000SS-2 exact specifications"
+          git push

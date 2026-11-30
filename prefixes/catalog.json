@@ -3,6 +3,6 @@
   "dataset": "SEPULKRUM Casio catalog",
   "encoding": "gzip",
   "assets": ["catalog.json.gz.part-00", "catalog.json.gz.part-01"],
-  "decompressed_sha256": "c765c4c75e05949f3a3520e11f3d4968b6e6546389bf6626be51aede08f227eb",
+  "decompressed_sha256": "a8dbdd9340d49cc65c559939a153d241f7bc3d3cbf50a7850816e67d80fd1ab0",
   "note": "The complete public JSON dataset is gzip-compressed. It is loaded directly by the public watch database."
 }

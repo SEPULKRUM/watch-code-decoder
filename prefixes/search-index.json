@@ -3,7 +3,7 @@
   "dataset": "SEPULKRUM unified search index",
   "encoding": "gzip",
   "asset": "search-index.json.gz",
-  "decompressed_sha256": "681286ee62e8280b7876ec4614c83adc5e9cd25e8f69d172d8158c515f20dd68",
-  "individual_watch_identifiers": 30071,
+  "decompressed_sha256": "2af35c99a5b40ec0c5b0dbbb53ce23162fea1b0c2917aced3cad2728a26fab47",
+  "individual_watch_identifiers": 30073,
   "note": "The complete public JSON index is gzip-compressed and remains directly accessible."
 }
