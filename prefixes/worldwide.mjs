@@ -1,4 +1,4 @@
-import {applySuppliedBreakdown,findBreakdownRow} from './scoped-breakdown.mjs?v=gwr-20261201';
+import {applySuppliedBreakdown,findBreakdownRow} from './scoped-breakdown.mjs?v=gwr-20261201-final';
 import {worldwide} from './worldwide-data.mjs?v=gbx-sfj-20261126';
 const compact=s=>String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
 const models=new Map(worldwide.records.map(r=>[compact(r.id),r]));
