@@ -1,9 +1,10 @@
-import {applyWorldwideInterpretations} from './worldwide.mjs?v=gwr-20261201-final';
-import {canonical2026Reference,applyMaster2026Interpretations} from './master-2026.mjs?v=gwr-20261201-final';
+import {decodeRangeman3410} from './rangeman3410.mjs?v=rangeman3410-20261202';
+import {applyWorldwideInterpretations} from './worldwide.mjs';
+import {canonical2026Reference,applyMaster2026Interpretations} from './master-2026.mjs';
 import {normalizeAnniversary} from './anniversary.mjs';
 import {decodeAwgM520ua} from './awg-m520ua.mjs';
 import {ownerPattern} from './owner-prefix-readings.mjs';
-import {applyGuide} from './guide-interpretations.mjs?v=gwr-20261201-final';
+import {applyGuide} from './guide-interpretations.mjs';
 import {prefixMeaning} from './prefix-meanings.mjs';
 import {appearanceForModel,variantOrderInterpretation} from './variant-interpretations.mjs';
 import {normalizeKnownModel,normalizeBCModel,modelRule,splitVariant,ruleSources} from './decoder-rules.mjs';
@@ -18,6 +19,7 @@ export function decodeModel(input,data=null,references=null){
  if(!/^[A-Z0-9-]+$/.test(cleaned))return {recognized:false,reason:'Enter a Casio model or prefix using letters, numbers and hyphens.',segments:[]};
  const key=compact(cleaned),exact=data?(Object.values(data.models).find(m=>compact(m.id)===key)||Object.values(data.models).find(m=>(m.specs?.supplied_aliases?.value||[]).some(alias=>compact(alias)===key))):null;
  const matches=exactReferences(references,cleaned);
+ const rangeman=decodeRangeman3410(cleaned,data,matches);if(rangeman)return rangeman;
  const arrows=decodeAwgM520ua(key,exact,matches);if(arrows)return arrows;
  if(exact?.specs?.reference_scope?.value==='2011_clock_index'){
   const prefix=exact.id.match(/^[A-Z]+/)?.[0]||'';
