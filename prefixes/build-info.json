@@ -1,11 +1,11 @@
 {
-  "asset_version": "rangeman3410-20261202",
+  "asset_version": "darwin-20261205",
   "search_index_sha256": "2af35c99a5b40ec0c5b0dbbb53ce23162fea1b0c2917aced3cad2728a26fab47",
   "reconciliation_sha256": "60f619c3e249c827f30c70302f008c702bcf2ae3ab481d923bc7e997531dc71f",
   "individual_watch_identifiers": 30073,
-  "public_revision": "rangeman3410-20261202",
+  "public_revision": "darwin-20261205",
   "snapshot_date": "2026-11-30",
-  "composite_updated_on": "2026-12-02",
-  "composite_watch_identifiers": 30104,
-  "composite_watch_groups": 29355
+  "composite_updated_on": "2026-12-05",
+  "composite_watch_identifiers": 30123,
+  "composite_watch_groups": 29365
 }
