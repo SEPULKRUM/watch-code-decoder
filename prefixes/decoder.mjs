@@ -1,22 +1,26 @@
-import {decodeSeries2500} from './series2500.mjs?v=series2500-family-20261207';
-import {decodeCharlesDarwin} from './charles-darwin.mjs';
-import {decodeRangeman3410} from './rangeman3410.mjs';
-import {applyWorldwideInterpretations} from './worldwide.mjs';
-import {canonical2026Reference,applyMaster2026Interpretations} from './master-2026.mjs?v=series2500-20261207';
-import {normalizeAnniversary} from './anniversary.mjs';
-import {decodeAwgM520ua} from './awg-m520ua.mjs';
-import {ownerPattern} from './owner-prefix-readings.mjs';
-import {applyGuide} from './guide-interpretations.mjs?v=series2500-20261207';
-import {prefixMeaning} from './prefix-meanings.mjs';
-import {appearanceForModel,variantOrderInterpretation} from './variant-interpretations.mjs';
-import {normalizeKnownModel,normalizeBCModel,modelRule,splitVariant,ruleSources} from './decoder-rules.mjs';
-import {exactReferences} from './model-references.mjs';
-import {entries} from './prefix-data.mjs';
+import {decodeSeries2500} from './series2500.mjs?v=gac-prefix-20261207';
+import {applyGacInterpretation,normalizeGacInput} from './gac-interpretations.mjs?v=gac-prefix-20261207';
+import {decodeCharlesDarwin} from './charles-darwin.mjs?v=gac-prefix-20261207';
+import {decodeRangeman3410} from './rangeman3410.mjs?v=gac-prefix-20261207';
+import {applyWorldwideInterpretations} from './worldwide.mjs?v=gac-prefix-20261207';
+import {canonical2026Reference,applyMaster2026Interpretations} from './master-2026.mjs?v=gac-prefix-20261207';
+import {normalizeAnniversary} from './anniversary.mjs?v=gac-prefix-20261207';
+import {decodeAwgM520ua} from './awg-m520ua.mjs?v=gac-prefix-20261207';
+import {ownerPattern} from './owner-prefix-readings.mjs?v=gac-prefix-20261207';
+import {applyGuide} from './guide-interpretations.mjs?v=gac-prefix-20261207';
+import {prefixMeaning} from './prefix-meanings.mjs?v=gac-prefix-20261207';
+import {appearanceForModel,variantOrderInterpretation} from './variant-interpretations.mjs?v=gac-prefix-20261207';
+import {normalizeKnownModel,normalizeBCModel,modelRule,splitVariant,ruleSources} from './decoder-rules.mjs?v=gac-prefix-20261207';
+import {exactReferences} from './model-references.mjs?v=gac-prefix-20261207';
+import {entries} from './prefix-data.mjs?v=gac-prefix-20261207';
 export {entries};
 export const referenceUrl='https://github.com/SEPULKRUM/watch-code-decoder/blob/main/prefixes/index.html';
 const compact=s=>String(s).toUpperCase().replace(/[^A-Z0-9]/g,'');
 export function decodeModel(input,data=null,references=null){
- const cleaned=canonical2026Reference(String(input||'').trim().toUpperCase().replace(/[−–—]/g,'-').replace(/\s+/g,''),{preserveRegional:true});
+ return applyGacInterpretation(decodeModelParts(input,data,references));
+}
+function decodeModelParts(input,data,references){
+ const cleaned=normalizeGacInput(canonical2026Reference(String(input||'').trim().toUpperCase().replace(/[−–—]/g,'-').replace(/\s+/g,''),{preserveRegional:true}),data,references);
  if(!cleaned)return {recognized:false,empty:true,segments:[]};
  if(!/^[A-Z0-9-]+$/.test(cleaned))return {recognized:false,reason:'Enter a Casio model or prefix using letters, numbers and hyphens.',segments:[]};
  const key=compact(cleaned),exact=data?(Object.values(data.models).find(m=>compact(m.id)===key)||Object.values(data.models).find(m=>(m.specs?.supplied_aliases?.value||[]).some(alias=>compact(alias)===key))):null;

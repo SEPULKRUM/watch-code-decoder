@@ -1,7 +1,7 @@
 {
   "source_repository": "SEPULKRUM/casio-watch-specs",
-  "source_commit": "c40e7677d4e6fff3c160b9e60adf7e166ade860b",
-  "beta_source_commit": "22c403da6e6011abc478f1881d4a0e60d70db294",
+  "source_commit": "bdc094996b2ffe0824ab6cb65c2b22171b679cdf",
+  "beta_source_commit": "3a6ad723861799037ad1202f8f3f963797fea76d",
   "destination": "https://sepulkrum.github.io/watch-code-decoder/prefixes/",
   "backup": "https://sepulkrum-casio-specs-beta.miniatureagave.chatgpt.site/",
   "individual_watch_identifiers": 30132,
@@ -9,10 +9,10 @@
     "DEPLOYMENT.md": "a23d8595383ef92a8cb4c626ae6aa9915f49490b0531b1ad2512f17d3a518bf9",
     "anniversary-data.mjs": "80334d630ee95c82910cd5098f9d89e2d1cd866e96137abf1a35387444770ac1",
     "anniversary.mjs": "3f1756090253ac4ae1a6dbd51922e7f88e30588dc19a6ab4e4060086de715e33",
-    "app.mjs": "d1bb27bb4ff8950e747d3f9dfc8d75dd48002bc4b16af02c6570f20df6dc701c",
+    "app.mjs": "75b390396cd7e1f26af40194c7ada0e78d6147826ea1e8342faef0a8e4d7fea4",
     "awg-m520ua.mjs": "79e3db2ab3451c427734a578b1c353e2486610351f39566d85ac0b4f608cee8e",
     "brand-emblem.svg": "83bd9517dc72df9d8cc459a58c0cd628af583e509aa9c413ce321248cfa2d7b3",
-    "build-info.json": "9108072d25aabf58dae7c81d2c1fd5bf22a141ac721b1e95f28e5fa9a1c1fd16",
+    "build-info.json": "5d982d375590bd2eaac5a79e5727dae91ae55d65afc0f7757ad92ffc1154071a",
     "catalog-1983-data.mjs": "e5611b5f1dc419060f36e42120e7182e0d4dada0368e988fdfb31324c796307a",
     "catalog-1983.mjs": "3e0a5ed65d9e1451e4daa5ac817b2e1cc420c3a5b7550a5ca2ba0a9c631595c0",
     "catalog-2011-reference.mjs": "843b9e87ba7b132c6874f1ec215234fdb2af278879383812a82bff1f125de492",
@@ -24,15 +24,15 @@
     "core.mjs": "9075da01c42dc275642ed2a0f956ccdc6615ac5f86d294afe45d01cf4fcf4d42",
     "creator-videos.mjs": "71a538cc08037e3f8f12deda06b51db643e7ecfb1dce9aeca55e1752e0a5ec62",
     "decoder-presentation.mjs": "784fb3c2eecdafbb063391f7e2e4d0e8b4f4af50e8c978a07dbb326d83418a5c",
-    "decoder-rules.mjs": "e5fc5bae67f26f5d8c2cf6b22071c951b98e34f6fc41503f69afe76cff764c5b",
-    "decoder.mjs": "a202e0446e376546497fecf9bacb0312a06993edfac4be8cdd00dde76e3b75a7",
+    "decoder-rules.mjs": "02fcf6e4294de86c547aace3a7ab19cc6a2639b7626b266e5427c9b214fd3923",
+    "decoder.mjs": "e19486c462e54453fe68708b9d4f2c1f629904f34040d2f153601c1a7dc26326",
     "dw-heritage-data.mjs": "af2d6bc0311105fc4439e9614ad200ee24f826fd7678940af3c8cddec77ff5c3",
     "dw-heritage-interpretations.mjs": "86582b29ab65e94772f2b00933b9b4951c911231a00f46340bbf240178afd3ef",
     "english.mjs": "273347dd491b69629be7b793d598e2f5046232a2ef72b20b12e77e7f279c3440",
     "family-classification.mjs": "bf67f6c6981950223fc8c2638aaa8852978d2c1bd526157d048c7ec908a66e5a",
     "guide-interpretations.mjs": "7af8e1678d66eba52a56aa201e38dcdb0fc48953d77c56cc63e69d83afab76ac",
     "historical-review.mjs": "443e38e042656cbd26322c67fd78f0bc3949ddb47df9940c57f99b25408a4018",
-    "index.html": "9cf466b931d6789ae94cde0488ea5b79ee76313245a55dea850ae2c0b2f3b33c",
+    "index.html": "68a20c0a5e272e73364d37ca9bc9968edcce6d051c3f5ec92346e284115f4dab",
     "lineage-interpretations.mjs": "0dc2748fdcd5a53923483882da25dc0bcae1bad8f08e2900e53ef8d5a09df41a",
     "master-2026-data.mjs": "b9cf68f684c6b8cbd61baab1f32b85715f1978ffce3f5be4ed9ff166311335fd",
     "master-2026.mjs": "c67e62d2320cc62802caf2579ffa21ab48342f6bb3e4a5082e9d41d189dbdd44",
@@ -55,7 +55,7 @@
     "parts-links.json": "f2ec9b6de441c13850acf33be96a0e38c1e0e7ea036252717a2a4d789948662e",
     "parts.mjs": "a0a69b4eca487d255539177f505a6509b6cc736f2c16bc3b12bdaa789cfcda15",
     "placeholder.txt": "6fe6775ecbdb9079fde197adb9b693caed5a4ebc4513ee44360f72f8891ecf90",
-    "prefix-data.mjs": "a462b10b9ea82cbaca296ed7c40fe863411e7ceffb159ea093f510ab06514d37",
+    "prefix-data.mjs": "469fb952fcdf29c9e66d6a48b5e7c8a4977e0ff181bbcab9be76f55769f59f9a",
     "prefix-meanings.mjs": "36137eb262f7c73ca0d5eef0bca98a8c767cde7a1dc96bc27fed7319e5b7562d",
     "protrek-reference.mjs": "35318c3675115c0df1477603782d7b4cd89c71c1d7aa15ac34bd02499601c921",
     "reconciliation-report.json": "60f619c3e249c827f30c70302f008c702bcf2ae3ab481d923bc7e997531dc71f",
@@ -94,7 +94,9 @@
     "tests/charles-darwin.test.mjs": "a84b0ec79fdce764893b4d228c3ba408cd9b660b7e988f5c9d1f8269f4e41b44",
     "series2500-data.mjs": "e8061ccc4d6f47aff37fcbd8bd3d6ef1457e5d04dd38d98eb187c8ad3ee238eb",
     "series2500.mjs": "3832bb4d8a4a26fe9648b37e954a7be2ce0f2d97dad8e7c307d7c6e3c63afea6",
-    "tests/series2500.test.mjs": "725ebf7777e160c1bea1525b7911397d36caca2bcc0b09bbd0ee6614e660bf74"
+    "tests/series2500.test.mjs": "725ebf7777e160c1bea1525b7911397d36caca2bcc0b09bbd0ee6614e660bf74",
+    "tests/gac-prefix.test.mjs": "6a2e6a9e9c77f6c7b29e133caad4635c02f2a5b80a9f8064442b978415f9bf76",
+    "gac-interpretations.mjs": "ed8664db3986c7d1625106948977dbb82cc5a3fb5fa3ad204a0d123afcd529ae"
   },
   "public_overrides": [
     "Removed the beta badge and changed the initial status to Public reference. Backup beta remains unchanged.",
@@ -537,5 +539,25 @@
     "no_color_or_JF_assigned_to_base_query": true,
     "undefined_page_header_fixed": true,
     "watch_counts_unchanged": true
+  },
+  "gac_prefix_fix": {
+    "date": "2026-12-07",
+    "indexed_GAC_identifiers_checked": 23,
+    "prefix": "GAC",
+    "explanatory_tokens": [
+      "G",
+      "A",
+      "C"
+    ],
+    "A_C_expansions": "inferred; archived manufacturer analog chronograph usage confirmed",
+    "older_families": [
+      "GAC-100",
+      "GAC-110"
+    ],
+    "unknown_GAC_1000": "Prefix and numeric series explained; exact identity, specifications and module remain unverified",
+    "watch_data_and_categories_changed": false,
+    "source_notes": "https://github.com/SEPULKRUM/casio-watch-specs/blob/main/docs/gac-prefix-coverage.md",
+    "validation": "228 Python tests;39 JavaScript test files passed. Five GAC regressions cover every existing canonical/compact/regional reference and the actual prefix renderer; all8 publicsite testfiles and rootdecoder regressions pass.",
+    "images_added": 0
   }
 }
