@@ -1,5 +1,5 @@
 import {applySuppliedBreakdown,findBreakdownRow} from './scoped-breakdown.mjs?v=gwr-20261201-final';
-import {master2026} from './master-2026-data.mjs?v=darwin-20261205';
+import {master2026} from './master-2026-data.mjs?v=series2500-20261207';
 import {applyCatalog1983} from './catalog-1983.mjs';
 import {moduleIds} from './core.mjs';
 export function applyMaster2026(catalog,index,report){

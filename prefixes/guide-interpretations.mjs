@@ -1,5 +1,5 @@
 import {regionalSuffixDescription} from './scoped-breakdown.mjs?v=gwr-20261201-final';
-import {applyMaster2026Interpretations} from './master-2026.mjs?v=darwin-20261205';
+import {applyMaster2026Interpretations} from './master-2026.mjs?v=series2500-20261207';
 import {applyWorldwideInterpretations} from './worldwide.mjs?v=gwr-20261201-final';
 import {applyDwHeritageInterpretations} from './dw-heritage-interpretations.mjs';
 import {applyOceanWaveInterpretations} from './ocean-wave-interpretations.mjs';

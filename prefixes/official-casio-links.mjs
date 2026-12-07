@@ -1,4 +1,4 @@
-import {officialCasioLinks} from './official-casio-links-data.mjs?v=darwin-20261205';
+import {officialCasioLinks} from './official-casio-links-data.mjs?v=series2500-20261207';
 import {regionalReferenceRoot} from './regional-models.mjs?v=official-audit-20261117';
 const domains=['casio.com','casio.jp','casio.co.jp','casio.com.cn','casio-europe.com'];
 export function officialCasioUrl(raw){try{const u=new URL(raw);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&domains.some(d=>u.hostname===d||u.hostname.endsWith('.'+d))?u.href:null}catch{return null}}
