@@ -1,4 +1,4 @@
-import {decodeSeries2500} from './series2500.mjs?v=series2500-20261207';
+import {decodeSeries2500} from './series2500.mjs?v=series2500-family-20261207';
 import {decodeCharlesDarwin} from './charles-darwin.mjs';
 import {decodeRangeman3410} from './rangeman3410.mjs';
 import {applyWorldwideInterpretations} from './worldwide.mjs';

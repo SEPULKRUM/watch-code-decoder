@@ -1,9 +1,9 @@
 {
-  "asset_version": "series2500-20261207",
+  "asset_version": "series2500-family-20261207",
   "search_index_sha256": "2af35c99a5b40ec0c5b0dbbb53ce23162fea1b0c2917aced3cad2728a26fab47",
   "reconciliation_sha256": "60f619c3e249c827f30c70302f008c702bcf2ae3ab481d923bc7e997531dc71f",
   "individual_watch_identifiers": 30073,
-  "public_revision": "series2500-20261207",
+  "public_revision": "series2500-family-20261207",
   "snapshot_date": "2026-11-30",
   "composite_updated_on": "2026-12-07",
   "composite_watch_identifiers": 30132,

@@ -1,6 +1,6 @@
 {
   "source_repository": "SEPULKRUM/casio-watch-specs",
-  "source_commit": "e5dcf6e1f5cdfa59c25cf44d4f9ab9ddb3138f48",
+  "source_commit": "c40e7677d4e6fff3c160b9e60adf7e166ade860b",
   "beta_source_commit": "22c403da6e6011abc478f1881d4a0e60d70db294",
   "destination": "https://sepulkrum.github.io/watch-code-decoder/prefixes/",
   "backup": "https://sepulkrum-casio-specs-beta.miniatureagave.chatgpt.site/",
@@ -9,10 +9,10 @@
     "DEPLOYMENT.md": "a23d8595383ef92a8cb4c626ae6aa9915f49490b0531b1ad2512f17d3a518bf9",
     "anniversary-data.mjs": "80334d630ee95c82910cd5098f9d89e2d1cd866e96137abf1a35387444770ac1",
     "anniversary.mjs": "3f1756090253ac4ae1a6dbd51922e7f88e30588dc19a6ab4e4060086de715e33",
-    "app.mjs": "8408b51d0f6874408a9eff3d628d87fcebb3ffb8f18c527a2f33cb72f0c3f2f9",
+    "app.mjs": "d1bb27bb4ff8950e747d3f9dfc8d75dd48002bc4b16af02c6570f20df6dc701c",
     "awg-m520ua.mjs": "79e3db2ab3451c427734a578b1c353e2486610351f39566d85ac0b4f608cee8e",
     "brand-emblem.svg": "83bd9517dc72df9d8cc459a58c0cd628af583e509aa9c413ce321248cfa2d7b3",
-    "build-info.json": "457fa230a97ffe64948a84e943a94fc1f6e341e942086b8c87c0248c1951c822",
+    "build-info.json": "9108072d25aabf58dae7c81d2c1fd5bf22a141ac721b1e95f28e5fa9a1c1fd16",
     "catalog-1983-data.mjs": "e5611b5f1dc419060f36e42120e7182e0d4dada0368e988fdfb31324c796307a",
     "catalog-1983.mjs": "3e0a5ed65d9e1451e4daa5ac817b2e1cc420c3a5b7550a5ca2ba0a9c631595c0",
     "catalog-2011-reference.mjs": "843b9e87ba7b132c6874f1ec215234fdb2af278879383812a82bff1f125de492",
@@ -25,14 +25,14 @@
     "creator-videos.mjs": "71a538cc08037e3f8f12deda06b51db643e7ecfb1dce9aeca55e1752e0a5ec62",
     "decoder-presentation.mjs": "784fb3c2eecdafbb063391f7e2e4d0e8b4f4af50e8c978a07dbb326d83418a5c",
     "decoder-rules.mjs": "e5fc5bae67f26f5d8c2cf6b22071c951b98e34f6fc41503f69afe76cff764c5b",
-    "decoder.mjs": "dac4ca595f36aebb6179cb8fc1f4a3b72a574952d02818b9972cf6ae14c3f850",
+    "decoder.mjs": "a202e0446e376546497fecf9bacb0312a06993edfac4be8cdd00dde76e3b75a7",
     "dw-heritage-data.mjs": "af2d6bc0311105fc4439e9614ad200ee24f826fd7678940af3c8cddec77ff5c3",
     "dw-heritage-interpretations.mjs": "86582b29ab65e94772f2b00933b9b4951c911231a00f46340bbf240178afd3ef",
     "english.mjs": "273347dd491b69629be7b793d598e2f5046232a2ef72b20b12e77e7f279c3440",
     "family-classification.mjs": "bf67f6c6981950223fc8c2638aaa8852978d2c1bd526157d048c7ec908a66e5a",
     "guide-interpretations.mjs": "7af8e1678d66eba52a56aa201e38dcdb0fc48953d77c56cc63e69d83afab76ac",
     "historical-review.mjs": "443e38e042656cbd26322c67fd78f0bc3949ddb47df9940c57f99b25408a4018",
-    "index.html": "595405aeb66131f56ebb11b91d75c70c178a2d5219921c4d9aa218650fab4162",
+    "index.html": "9cf466b931d6789ae94cde0488ea5b79ee76313245a55dea850ae2c0b2f3b33c",
     "lineage-interpretations.mjs": "0dc2748fdcd5a53923483882da25dc0bcae1bad8f08e2900e53ef8d5a09df41a",
     "master-2026-data.mjs": "b9cf68f684c6b8cbd61baab1f32b85715f1978ffce3f5be4ed9ff166311335fd",
     "master-2026.mjs": "c67e62d2320cc62802caf2579ffa21ab48342f6bb3e4a5082e9d41d189dbdd44",
@@ -73,7 +73,7 @@
     "style.css": "61f0dcee194cb0487d9059dcd0aa93187f2f9b319a86996eb6ce5d9fa577d3be",
     "unified-models.csv": "ece1bf05e5684961b30c94b35fb1eca4fc21faebf24e8a0304de5a3f0e245155",
     "unified-models.csv.gz": "8364f15e76f7d9e0806f68ad1862d6f64659b017e3af09ef24a7c922ba648eea",
-    "unified-search.mjs": "265aa998ee6ebf872e0b583c373a5355b65eb387148bc8033ffc338c814f595c",
+    "unified-search.mjs": "b0c6cd19d9701ed917c0f88a456c11dc6a4a8ff3949a9a38e7c243adeb10bcb3",
     "variant-interpretations.mjs": "65eee0ee326d5be8c36475811c1435a5b14f658eb835ac398b312a0f34c5e7c0",
     "video-families.mjs": "98cc42902c24503e160fa66b2d188854bf993f6e9998f3f6d8368d97b6081402",
     "watches.csv": "956065a1b9c9c4a08994d6f5fe7fad0d888d7b4378e6937ae4b9b9bdad33d818",
@@ -93,8 +93,8 @@
     "charles-darwin.mjs": "f5d80bc40dfcd7167e1b11a8238d03678839fc53425cd5433ccc0c684b772f47",
     "tests/charles-darwin.test.mjs": "a84b0ec79fdce764893b4d228c3ba408cd9b660b7e988f5c9d1f8269f4e41b44",
     "series2500-data.mjs": "e8061ccc4d6f47aff37fcbd8bd3d6ef1457e5d04dd38d98eb187c8ad3ee238eb",
-    "series2500.mjs": "af34ae3d5a430f086c07dd56ce5bfd975fe697a3bee2795bf8b70e4eb40b29b3",
-    "tests/series2500.test.mjs": "433d2407da493e53103c37c366c0db9e75bd6e35258a6be4945d6304bd9cb140"
+    "series2500.mjs": "3832bb4d8a4a26fe9648b37e954a7be2ce0f2d97dad8e7c307d7c6e3c63afea6",
+    "tests/series2500.test.mjs": "725ebf7777e160c1bea1525b7911397d36caca2bcc0b09bbd0ee6614e660bf74"
   },
   "public_overrides": [
     "Removed the beta badge and changed the initial status to Public reference. Backup beta remains unchanged.",
@@ -524,5 +524,18 @@
     "date": "2026-12-07",
     "images_added": 0,
     "five_year_battery_claim": "Supplied claim pending independent corroboration; confirmed normal estimate is two years"
+  },
+  "series2500_family_fix": {
+    "date": "2026-12-07",
+    "family_queries": {
+      "GAC-2500": 4,
+      "GMC-2500": 5,
+      "GMC-2500D": 2,
+      "GMC-2500G": 1
+    },
+    "individual_letter_explanations": true,
+    "no_color_or_JF_assigned_to_base_query": true,
+    "undefined_page_header_fixed": true,
+    "watch_counts_unchanged": true
   }
 }

@@ -1,4 +1,4 @@
-import {normalizeSeries2500Input} from './series2500.mjs?v=series2500-20261207';
+import {normalizeSeries2500Input} from './series2500.mjs?v=series2500-family-20261207';
 import {displaySuppliedRecord} from './scoped-breakdown.mjs';
 import {groupRegionalMatches,isBaseReference,regionalReferenceRoot} from './regional-models.mjs';
 import {englishText} from './english.mjs';
