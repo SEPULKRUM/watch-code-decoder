@@ -15,7 +15,7 @@ export class TestElement{
  querySelectorAll(selector){const found=[];for(const c of this.children){if(typeof c!=='object'||!c)continue;if(c.matches(selector))found.push(c);found.push(...c.querySelectorAll(selector))}return found}
  showModal(){this.open=true;}close(){this.open=false;}focus(){}scrollIntoView(){}
 }
-export async function createDetailHarness(catalog,index,{appUrl=new URL('../../web/app.mjs',import.meta.url)}={}){
+export async function createDetailHarness(catalog,index,{appUrl=new URL('../../app.mjs',import.meta.url)}={}){
  const raw=await fs.readFile(appUrl,'utf8'),bindings={};
  for(const m of raw.matchAll(/^import\s+\{([^}]+)\}\s+from\s+['"]([^'"]+)['"];?$/gm)){
   const module=await import(new URL(m[2],appUrl));for(const name of m[1].split(',').map(s=>s.trim()))bindings[name]=module[name];

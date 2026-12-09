@@ -1,3 +1,5 @@
+import {siteFixture} from './helpers/site-fixture.mjs';
+import {novdec2026} from '../novdec2026-data.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -6,30 +8,8 @@ import {decodeModel} from '../decoder.mjs';
 import {searchUnified,validateSearchIndex} from '../unified-search.mjs';
 import {regionalGroupFor} from '../regional-models.mjs';
 import {master2026} from '../master-2026-data.mjs';
-import {applyMaster2026} from '../master-2026.mjs';
 import {createDetailHarness} from './helpers/detail-harness.mjs';
-import {applyRangeman3410} from '../rangeman3410.mjs';
-import zlib from 'node:zlib';import crypto from 'node:crypto';import {applyCatalog1983} from '../catalog-1983.mjs';
-import {researchPdfs} from '../research-pdfs-data.mjs';
-import {moduleComparison} from '../module-comparison-data.mjs';
-import {metalSquares} from '../metal-squares-data.mjs';
-import {specialVariants} from '../special-variants-data.mjs';
-import {seriesPdfs} from '../series-pdfs-data.mjs';
-import {mudFrog} from '../mud-frog-data.mjs';
-import {oceanWave} from '../ocean-wave-data.mjs';
-import {dwHeritage} from '../dw-heritage-data.mjs';
-import {worldwide} from '../worldwide-data.mjs';
-const read=n=>fs.readFileSync(new URL('../'+n,import.meta.url));const cat=JSON.parse(zlib.gunzipSync(Buffer.concat(['catalog.json.gz.part-00','catalog.json.gz.part-01'].map(read)))), bytes=zlib.gunzipSync(read('search-index.json.gz')),idx=JSON.parse(bytes),r=JSON.parse(read('reconciliation-report.json'));idx._sha256=crypto.createHash('sha256').update(bytes).digest('hex');let p=applyCatalog1983(cat,idx,r);
-p=applyCatalog1983(p.catalog,p.index,p.report,researchPdfs,'research_pdf_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,moduleComparison,'module_comparison_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,metalSquares,'metal_square_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,specialVariants,'special_variant_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,seriesPdfs,'series_pdf_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,mudFrog,'series_pdf_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,oceanWave,'series_pdf_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,dwHeritage,'series_pdf_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,worldwide,'worldwide_evidence');
-p=applyMaster2026(p.catalog,p.index,p.report);p=applyRangeman3410(p.catalog,p.index,p.report);p=applyCharlesDarwin(p.catalog,p.index,p.report);const c=p.catalog,i=p.index;
+const c=JSON.parse(JSON.stringify(siteFixture.catalog)),i=JSON.parse(JSON.stringify(siteFixture.index));
 const exacts=charlesDarwin.variants.flatMap(row=>[row.model,...row.aliases]);
 
 test('all 15 exact watches and nine JR aliases remain searchable without merging different colorways',()=>{
@@ -57,7 +37,7 @@ test('collaboration tokens remain atomic, historical modifiers unresolved, and J
 });
 
 test('only two 2026 records enter the release master; historical and prior modern collections retain dates and unknowns',()=>{
- assert.equal(master2026.current_identifiers.length,206);
+ assert.equal(master2026.current_identifiers.length,novdec2026.reconciliation.resulting_master_records);
  const scope=new Set(charlesDarwin.variants.map(r=>r.model));assert.deepEqual(master2026.current_identifiers.filter(id=>scope.has(id)).sort(),['GA-B2100CDF-2A','GW-B5600CDF-4']);
  assert.equal(charlesDarwin.models_2026.length,2);
  for(const row of charlesDarwin.variants){assert.equal(row.release_japan.length,{year:4,month:7,day:10}[row.release_precision]);if(row.year===1999){const specs=c.models[row.model].specs;for(const field of ['dimensions_mm','weight_g','band_material','case_material','glass'])assert.equal(specs[field],undefined,row.model+' / '+field);assert.equal(row.watch_specifications.dimensions_mm,null);assert.equal(row.watch_specifications.weight_g,null);assert.notEqual(specs.module_id?.value,'5416')}
@@ -78,7 +58,7 @@ test('exact modern case materials and specimen observations do not spread betwee
 });
 
 test('real detail dialogs open every canonical, JR and compact spelling and link all 15 collaboration entries',async()=>{
- const h=await createDetailHarness(c,i,{appUrl:new URL('../app.mjs',import.meta.url)});
+ const h=await createDetailHarness(c,i);
  for(const row of charlesDarwin.variants)for(const query of [row.model,...row.aliases,row.model.replaceAll('-','')]){
   h.open(query,false);assert.ok(h.dialog.open);assert.equal(h.body.querySelector('h2').textContent,row.model);assert.match(h.body.textContent,/Charles Darwin Foundation · exact model research/);assert.ok(h.body.textContent.includes(row.release_japan));
   const section=h.body.querySelector('.charles-darwin-detail');const buttons=section.querySelectorAll('button');assert.equal(buttons.length,15);buttons.at(-1).click();assert.equal(h.body.querySelector('h2').textContent,'GA-B2100CDF-2A');

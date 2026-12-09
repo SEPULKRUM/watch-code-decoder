@@ -1,4 +1,4 @@
-import {englishText} from './english.mjs?v=0dbd25b722fbd8b7';
+import {englishText} from './english.mjs?v=novdec2026-uk-20261209';
 export const value=(record,key)=>record?.specs?.[key]?.value ?? null;
 export const compact=s=>String(s).toLowerCase().replace(/[^a-z0-9]/g,'');
 export function moduleIds(model){return value(model,'module_candidates') || [value(model,'module_id') || model.module].filter(Boolean).map(String)}

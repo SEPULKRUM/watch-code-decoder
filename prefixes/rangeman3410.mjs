@@ -1,6 +1,6 @@
-import {rangeman3410} from './rangeman3410-data.mjs?v=rangeman3410-20261202';
-import {applyCatalog1983} from './catalog-1983.mjs';
-import {moduleIds} from './core.mjs';
+import {rangeman3410} from './rangeman3410-data.mjs?v=novdec2026-uk-20261209';
+import {applyCatalog1983} from './catalog-1983.mjs?v=novdec2026-uk-20261209';
+import {moduleIds} from './core.mjs?v=novdec2026-uk-20261209';
 export {rangeman3410};
 const compact=s=>String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
 const rows=new Map(rangeman3410.variants.map(v=>[v.model,v])),known=new Map();

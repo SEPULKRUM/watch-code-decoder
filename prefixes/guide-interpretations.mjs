@@ -1,13 +1,13 @@
-import {regionalSuffixDescription} from './scoped-breakdown.mjs?v=gwr-20261201-final';
-import {applyMaster2026Interpretations} from './master-2026.mjs?v=series2500-20261207';
-import {applyWorldwideInterpretations} from './worldwide.mjs?v=gwr-20261201-final';
-import {applyDwHeritageInterpretations} from './dw-heritage-interpretations.mjs';
-import {applyOceanWaveInterpretations} from './ocean-wave-interpretations.mjs';
-import {applyMudFrogInterpretations} from './mud-frog-interpretations.mjs';
-import {applySeriesInterpretations} from './series-interpretations.mjs';
-import {applyLineageInterpretation,lineageConfigurations} from './lineage-interpretations.mjs';
-import {applyAnniversary,anniversaryReferenceSections} from './anniversary.mjs';
-import {applyOwnerModifier,ownerReadings} from './owner-prefix-readings.mjs?v=gbx-sfj-20261126';
+import {regionalSuffixDescription} from './scoped-breakdown.mjs?v=novdec2026-uk-20261209';
+import {applyMaster2026Interpretations} from './master-2026.mjs?v=novdec2026-uk-20261209';
+import {applyWorldwideInterpretations} from './worldwide.mjs?v=novdec2026-uk-20261209';
+import {applyDwHeritageInterpretations} from './dw-heritage-interpretations.mjs?v=novdec2026-uk-20261209';
+import {applyOceanWaveInterpretations} from './ocean-wave-interpretations.mjs?v=novdec2026-uk-20261209';
+import {applyMudFrogInterpretations} from './mud-frog-interpretations.mjs?v=novdec2026-uk-20261209';
+import {applySeriesInterpretations} from './series-interpretations.mjs?v=novdec2026-uk-20261209';
+import {applyLineageInterpretation,lineageConfigurations} from './lineage-interpretations.mjs?v=novdec2026-uk-20261209';
+import {applyAnniversary,anniversaryReferenceSections} from './anniversary.mjs?v=novdec2026-uk-20261209';
+import {applyOwnerModifier,ownerReadings} from './owner-prefix-readings.mjs?v=novdec2026-uk-20261209';
 // Selected watch facts and scoped interpretations from the supplied five-page guide.
 // No PDF, advertising artwork or source-page reproduction is distributed.
 export const guideSource='https://github.com/SEPULKRUM/casio-watch-specs/blob/main/docs/full-guide-coverage.md';

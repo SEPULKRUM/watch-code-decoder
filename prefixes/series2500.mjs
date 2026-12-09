@@ -1,6 +1,6 @@
-import {series2500} from './series2500-data.mjs';
-import {applyCatalog1983} from './catalog-1983.mjs';
-import {moduleIds} from './core.mjs';
+import {series2500} from './series2500-data.mjs?v=novdec2026-uk-20261209';
+import {applyCatalog1983} from './catalog-1983.mjs?v=novdec2026-uk-20261209';
+import {moduleIds} from './core.mjs?v=novdec2026-uk-20261209';
 export {series2500};
 const compact=s=>String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'');const known=new Map();
 for(const row of series2500.variants)for(const id of [row.model,...row.aliases]){const key=compact(id);if(!known.has(key))known.set(key,[]);known.get(key).push({id,row})}

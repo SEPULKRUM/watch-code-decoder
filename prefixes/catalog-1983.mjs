@@ -1,6 +1,6 @@
-import {familyForModel} from './family-classification.mjs?v=regional-groups-20261117';
-import {catalog1983} from './catalog-1983-data.mjs?v=seven-special-20261117';
-import {moduleIds} from './core.mjs?v=seven-special-20261117';
+import {familyForModel} from './family-classification.mjs?v=novdec2026-uk-20261209';
+import {catalog1983} from './catalog-1983-data.mjs?v=novdec2026-uk-20261209';
+import {moduleIds} from './core.mjs?v=novdec2026-uk-20261209';
 export {catalog1983};
 
 // A bounded source addendum lets production retain its existing base artifacts.

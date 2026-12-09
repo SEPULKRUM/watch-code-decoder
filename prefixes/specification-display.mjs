@@ -1,4 +1,4 @@
-import {englishText} from './english.mjs?v=7c8896384ae6cc00';
+import {englishText} from './english.mjs?v=novdec2026-uk-20261209';
 const waterFields=new Set(['water_resistance_rating','water_resistance_m','water_resistance_bar']);
 function readings(text,unit){
  const expression=unit==='m'?/(\d+(?:\.\d+)?)\s*[- ]?\s*(?:meters?|metres?|m)\b/gi:/(\d+(?:\.\d+)?)\s*[- ]?\s*bars?\b/gi;

@@ -1,4 +1,4 @@
-import {safeUrl,compact} from './core.mjs?v=7c8896384ae6cc00';
+import {safeUrl,compact} from './core.mjs?v=novdec2026-uk-20261209';
 export function validateParts(data){
  if(data?.schema_version!==1||data.supplier!=='Boley'||!data.models||Array.isArray(data.models)||typeof data.models!=='object')throw Error('Parts references could not be read.');
  return data;

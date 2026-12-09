@@ -1,6 +1,6 @@
-import {charlesDarwin} from './charles-darwin-data.mjs?v=darwin-20261205';
-import {applyCatalog1983} from './catalog-1983.mjs';
-import {moduleIds} from './core.mjs';
+import {charlesDarwin} from './charles-darwin-data.mjs?v=novdec2026-uk-20261209';
+import {applyCatalog1983} from './catalog-1983.mjs?v=novdec2026-uk-20261209';
+import {moduleIds} from './core.mjs?v=novdec2026-uk-20261209';
 export {charlesDarwin};
 const compact=s=>String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
 const table=new Map();for(const row of charlesDarwin.variants)for(const id of [row.model,...(row.aliases||[])]){const key=compact(id);if(!table.has(key))table.set(key,[]);table.get(key).push({id,row})}

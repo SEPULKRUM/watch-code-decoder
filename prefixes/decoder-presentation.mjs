@@ -1,4 +1,4 @@
-import {englishText} from './english.mjs?v=7c8896384ae6cc00';
+import {englishText} from './english.mjs?v=novdec2026-uk-20261209';
 // Evidence categories describe the claim, independently of tile and watch colours.
 const colorNames=['','Black','Blue','Green','Red','Brown','Purple','White','Silver / gray','Yellow / gold'];
 export const colorSwatches=['','#111111','#176db4','#287b43','#c73336','#805334','#75459c','#ffffff','#a5a8ae','#d1ad3e'];

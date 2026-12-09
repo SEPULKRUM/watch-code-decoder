@@ -1,3 +1,5 @@
+import {siteFixture} from './helpers/site-fixture.mjs';
+import {novdec2026} from '../novdec2026-data.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -7,36 +9,12 @@ import {searchUnified,validateSearchIndex} from '../unified-search.mjs';
 import {regionalGroupFor} from '../regional-models.mjs';
 import {master2026} from '../master-2026-data.mjs';
 import {createDetailHarness} from './helpers/detail-harness.mjs';
-import {applyMaster2026} from '../master-2026.mjs';
-import {applyRangeman3410} from '../rangeman3410.mjs';
-import {applyCharlesDarwin} from '../charles-darwin.mjs';
-import zlib from 'node:zlib';import crypto from 'node:crypto';import {applyCatalog1983} from '../catalog-1983.mjs';
-import {researchPdfs} from '../research-pdfs-data.mjs';
-import {moduleComparison} from '../module-comparison-data.mjs';
-import {metalSquares} from '../metal-squares-data.mjs';
-import {specialVariants} from '../special-variants-data.mjs';
-import {seriesPdfs} from '../series-pdfs-data.mjs';
-import {mudFrog} from '../mud-frog-data.mjs';
-import {oceanWave} from '../ocean-wave-data.mjs';
-import {dwHeritage} from '../dw-heritage-data.mjs';
-import {worldwide} from '../worldwide-data.mjs';
-const read=n=>fs.readFileSync(new URL('../'+n,import.meta.url));const cat=JSON.parse(zlib.gunzipSync(Buffer.concat(['catalog.json.gz.part-00','catalog.json.gz.part-01'].map(read)))), bytes=zlib.gunzipSync(read('search-index.json.gz')),idx=JSON.parse(bytes),r=JSON.parse(read('reconciliation-report.json'));idx._sha256=crypto.createHash('sha256').update(bytes).digest('hex');let p=applyCatalog1983(cat,idx,r);
-p=applyCatalog1983(p.catalog,p.index,p.report,researchPdfs,'research_pdf_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,moduleComparison,'module_comparison_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,metalSquares,'metal_square_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,specialVariants,'special_variant_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,seriesPdfs,'series_pdf_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,mudFrog,'series_pdf_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,oceanWave,'series_pdf_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,dwHeritage,'series_pdf_evidence');
-p=applyCatalog1983(p.catalog,p.index,p.report,worldwide,'worldwide_evidence');
-p=applyMaster2026(p.catalog,p.index,p.report);p=applyRangeman3410(p.catalog,p.index,p.report);p=applyCharlesDarwin(p.catalog,p.index,p.report);p=applySeries2500(p.catalog,p.index,p.report);const c=p.catalog,i=p.index;
-
+const c=JSON.parse(JSON.stringify(siteFixture.catalog)),i=JSON.parse(JSON.stringify(siteFixture.index));
 const expected=[['GAC-2500-1A',47,145,20900],['GAC-2500-3A',47,145,20900],['GAC-2500-7A',47,145,20900],['GAC-2500-9A',47,145,20900],['GMC-2500-1A',68,280,37400],['GMC-2500-1A8',68,280,37400],['GMC-2500G-9A',68,300,39600],['GMC-2500D-1A',138,350,49500],['GMC-2500D-1A2',138,350,49500]];
 const codes=expected.map(([id])=>id);
 
 test('nine existing canonical variants, nine JF references and known US/compact spellings stay searchable as nine physical groups',()=>{
- assert.equal(series2500.variants.length,9);assert.equal(master2026.current_identifiers.length,206);assert.deepEqual(series2500.variants.map(r=>r.model).sort(),codes.slice().sort());
+ assert.equal(series2500.variants.length,9);assert.equal(master2026.current_identifiers.length,novdec2026.reconciliation.resulting_master_records);assert.deepEqual(series2500.variants.map(r=>r.model).sort(),codes.slice().sort());
  const groups=new Set();for(const [id]of expected){const row=series2500Record(id);assert.equal(row.family_key,id.split('-')[0]);assert.equal(c.models[id].specs.module_id.value,'5757');assert.ok(master2026.current_identifiers.includes(id));
   for(const q of [id,id+'JF',id.replace(/^([A-Z]+)-/,'$1'),id.replaceAll('-',''),(id+'JF').replaceAll('-','')]){assert.equal(canonicalSeries2500Reference(q),id);const found=searchUnified(i,c,{query:q,groupRegional:true});assert.ok(found.records.some(r=>r.regional_ids.includes(id)),q);assert.equal(decodeModel(q,c).moduleAssociation.module_id,'5757')}
   const base=regionalGroupFor(i,c,id),jp=regionalGroupFor(i,c,id+'JF');assert.equal(base.key,jp.key);groups.add(base.key);
@@ -73,7 +51,7 @@ test('unsupported 2500 combinations stay unregistered and unrelated GBX/SFJ and 
 });
 
 test('real details open all alias spellings and expose a nine-variant selector with individual prices and wrist sizes',async()=>{
- const h=await createDetailHarness(c,i,{appUrl:new URL('../app.mjs',import.meta.url)});for(const [id,weight,usd,jpy]of expected)for(const q of [id,id+'JF',id.replace(/^([A-Z]+)-/,'$1'),id.replaceAll('-','')]){h.open(q,false);assert.ok(h.dialog.open);assert.equal(h.body.querySelector('h2').textContent,id);assert.match(h.body.textContent,/G-SHOCK 2500 · exact variant and Module 5757/);assert.ok(h.body.textContent.includes(String(jpy)));assert.ok(h.body.textContent.includes(String(usd)));assert.ok(h.body.textContent.includes(String(weight)));const section=h.body.querySelector('.series2500-detail'),buttons=section.querySelectorAll('.series2500-variant');assert.equal(buttons.length,9);buttons.at(-1).click();assert.equal(h.body.querySelector('h2').textContent,'GMC-2500D-1A2')}
+ const h=await createDetailHarness(c,i);for(const [id,weight,usd,jpy]of expected)for(const q of [id,id+'JF',id.replace(/^([A-Z]+)-/,'$1'),id.replaceAll('-','')]){h.open(q,false);assert.ok(h.dialog.open);assert.equal(h.body.querySelector('h2').textContent,id);assert.match(h.body.textContent,/G-SHOCK 2500 · exact variant and Module 5757/);assert.ok(h.body.textContent.includes(String(jpy)));assert.ok(h.body.textContent.includes(String(usd)));assert.ok(h.body.textContent.includes(String(weight)));const section=h.body.querySelector('.series2500-detail'),buttons=section.querySelectorAll('.series2500-variant');assert.equal(buttons.length,9);buttons.at(-1).click();assert.equal(h.body.querySelector('h2').textContent,'GMC-2500D-1A2')}
 });
 
 test('bounded update is immutable and idempotent, retains verified facts and earlier evidence, and omits zero eligible identifiers',()=>{
@@ -93,7 +71,7 @@ test('family-only 2500 references explain their own letters without borrowing a 
 });
 
 test('real prefix renderer shows family chips, relevant selectable watches and source headers without undefined pages',async()=>{
- const hasId=(button,id)=>new RegExp('(?:^|\\s)'+id+'(?:\\s|$)').test(button.textContent);const h=await createDetailHarness(c,i,{appUrl:new URL('../app.mjs',import.meta.url)}),families=[['GAC-2500',['G','A','C','2500'],expected.filter(([id])=>id.startsWith('GAC')).map(([id])=>id)],['GMC-2500',['G','M','C','2500'],expected.filter(([id])=>id.startsWith('GMC')).map(([id])=>id)],['GMC-2500D',['G','M','C','2500','D'],['GMC-2500D-1A','GMC-2500D-1A2']],['GMC-2500G',['G','M','C','2500','G'],['GMC-2500G-9A']]];
+ const hasId=(button,id)=>new RegExp('(?:^|\\s)'+id+'(?:\\s|$)').test(button.textContent);const h=await createDetailHarness(c,i),families=[['GAC-2500',['G','A','C','2500'],expected.filter(([id])=>id.startsWith('GAC')).map(([id])=>id)],['GMC-2500',['G','M','C','2500'],expected.filter(([id])=>id.startsWith('GMC')).map(([id])=>id)],['GMC-2500D',['G','M','C','2500','D'],['GMC-2500D-1A','GMC-2500D-1A2']],['GMC-2500G',['G','M','C','2500','G'],['GMC-2500G-9A']]];
  for(const [family,tokens,variants]of families){h.query(family);h.render();const root=h.roots.get('#prefix-result');assert.equal(root.hidden,false);assert.doesNotMatch(root.textContent,/undefined/i);assert.deepEqual(root.querySelectorAll('.decode-chip').map(chip=>chip.textContent),tokens);assert.doesNotMatch(root.textContent,/This exact model is not yet/,'A known family must provide its watches instead of a missing-model message');const buttons=root.querySelectorAll('button').filter(button=>variants.some(id=>hasId(button,id)));assert.equal(buttons.length,variants.length);
   for(const id of variants){const button=buttons.find(item=>hasId(item,id));assert.ok(button,id);h.dialog.close();button.click();assert.ok(h.dialog.open,id);assert.equal(h.body.querySelector('h2').textContent,id)}
  }

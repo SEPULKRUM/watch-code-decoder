@@ -1,7 +1,7 @@
-import {applySuppliedBreakdown,findBreakdownRow} from './scoped-breakdown.mjs?v=gwr-20261201-final';
-import {master2026} from './master-2026-data.mjs?v=series2500-20261207';
-import {applyCatalog1983} from './catalog-1983.mjs';
-import {moduleIds} from './core.mjs';
+import {applySuppliedBreakdown,findBreakdownRow} from './scoped-breakdown.mjs?v=novdec2026-uk-20261209';
+import {master2026} from './master-2026-data.mjs?v=novdec2026-uk-20261209';
+import {applyCatalog1983} from './catalog-1983.mjs?v=novdec2026-uk-20261209';
+import {moduleIds} from './core.mjs?v=novdec2026-uk-20261209';
 export function applyMaster2026(catalog,index,report){
  const patch=applyCatalog1983(catalog,index,report,master2026,'master_2026_evidence');
  const next=structuredClone(patch.catalog),search=structuredClone(patch.index),summary=structuredClone(patch.report),history=[];
