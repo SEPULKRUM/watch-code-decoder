@@ -1,7 +1,7 @@
 {
   "source_repository": "SEPULKRUM/casio-watch-specs",
-  "source_commit": "f0e5e9d98e42ec8aba9b2d15cb5627f038f3b0e1",
-  "beta_source_commit": "f6e23a9cba4dec141186fe2ecd0d8a721796805a",
+  "source_commit": "e92a4975d2ddda682d1db566b953e5ac130a5c14",
+  "beta_source_commit": "3834593337849f2fb1f965d9f78d789003497291",
   "destination": "https://sepulkrum.github.io/watch-code-decoder/prefixes/",
   "backup": "https://sepulkrum-casio-specs-beta.miniatureagave.chatgpt.site/",
   "individual_watch_identifiers": 30166,
@@ -9,10 +9,10 @@
     "DEPLOYMENT.md": "a23d8595383ef92a8cb4c626ae6aa9915f49490b0531b1ad2512f17d3a518bf9",
     "anniversary-data.mjs": "80334d630ee95c82910cd5098f9d89e2d1cd866e96137abf1a35387444770ac1",
     "anniversary.mjs": "3f1756090253ac4ae1a6dbd51922e7f88e30588dc19a6ab4e4060086de715e33",
-    "app.mjs": "08c6200765e98f90f5f0adbdac9181180869144b8f017b89a5290149b32c45ca",
+    "app.mjs": "a6111578b7c72a11a63ab44bf0fd602787eafa3e6dbdf3e34371ba521d448388",
     "awg-m520ua.mjs": "79e3db2ab3451c427734a578b1c353e2486610351f39566d85ac0b4f608cee8e",
     "brand-emblem.svg": "83bd9517dc72df9d8cc459a58c0cd628af583e509aa9c413ce321248cfa2d7b3",
-    "build-info.json": "9f66318f98b37c178140c1b3447c43f88aa14302ddddbb89b0c6fad8856de181",
+    "build-info.json": "65f647d714849e6fde013e03c736a7fa990560b1a262ec9d61e22e8e03460cec",
     "catalog-1983-data.mjs": "e5611b5f1dc419060f36e42120e7182e0d4dada0368e988fdfb31324c796307a",
     "catalog-1983.mjs": "ce9a00ba7de06d9ccb6092c1622f77bb6a1d7e328b62f5cc62dfc313d33412b9",
     "catalog-2011-reference.mjs": "843b9e87ba7b132c6874f1ec215234fdb2af278879383812a82bff1f125de492",
@@ -32,7 +32,7 @@
     "family-classification.mjs": "bf67f6c6981950223fc8c2638aaa8852978d2c1bd526157d048c7ec908a66e5a",
     "guide-interpretations.mjs": "6809d1adbccc5f93c969242f215859aa5521397001877cbcdd21da583f1e20df",
     "historical-review.mjs": "443e38e042656cbd26322c67fd78f0bc3949ddb47df9940c57f99b25408a4018",
-    "index.html": "7db1e913df79dc0c9160fcddf5aaad05a63f56e7e63ff6a8d82a08cb92a33710",
+    "index.html": "7e15fee8f2c2f8bc25bdce643d4982182f2eb916d4d534a07c8152bbef46843b",
     "lineage-interpretations.mjs": "0dc2748fdcd5a53923483882da25dc0bcae1bad8f08e2900e53ef8d5a09df41a",
     "master-2026-data.mjs": "abc85af9e3b5ae3f29f2c21e7e1fcf012b2727ae527be964e5da15ece5b41134",
     "master-2026.mjs": "addbf8688387b4478e8c552cc7df04cff7afde7228f387fa57296e5670fdd8fb",
@@ -70,7 +70,7 @@
     "series-pdfs-data.mjs": "5cab520f7bc3f44346fef41a94a7b24cd4af11f30038f0efee1990ee7e1ec4d9",
     "special-variants-data.mjs": "bacfbe9269fe61e01912274b82368644705ce768db26f59f3a5b76b6447685a9",
     "specification-display.mjs": "362b318bd33442a18eb16d6f720a2c34f3b253eb60a1993510b405b1569173b1",
-    "style.css": "61f0dcee194cb0487d9059dcd0aa93187f2f9b319a86996eb6ce5d9fa577d3be",
+    "style.css": "c1ed9b6cf1d7098aa6dfdb9929e1bfca9149e10d9fa9052fb8ae879154816b2d",
     "unified-models.csv": "ece1bf05e5684961b30c94b35fb1eca4fc21faebf24e8a0304de5a3f0e245155",
     "unified-models.csv.gz": "8364f15e76f7d9e0806f68ad1862d6f64659b017e3af09ef24a7c922ba648eea",
     "unified-search.mjs": "f7dcb1f624264cc855ed01dc116889c7405dcbfc61c079d0421fda85a993be9a",
@@ -100,7 +100,8 @@
     "tests/helpers/site-fixture.mjs": "3ba6b4920b19c4df961e30d892af9eade43517f73f18b976e8ac9caacd815535",
     "tests/novdec2026.test.mjs": "150741fa219c75e2185a7b10f64804ea4e76db8f30e7322b2e0491be3803c8fd",
     "novdec2026-data.mjs": "37675c042b99a4ee1358311e24fc4e3015bb4f5ad7196cb9b12cc4aa2f776e72",
-    "novdec2026.mjs": "dee707683470ce4a4bc65c6e594c3636442c4f49cd2ddd857b4dcde6f7898360"
+    "novdec2026.mjs": "dee707683470ce4a4bc65c6e594c3636442c4f49cd2ddd857b4dcde6f7898360",
+    "tests/source-notes-layout.test.mjs": "6a88a112d8329f463caee0d83c1e7148437c71f5be016179292a1a96dfb428f4"
   },
   "public_overrides": [
     "Removed the beta badge and changed the initial status to Public reference. Backup beta remains unchanged.",
@@ -587,5 +588,14 @@
     "images_added": 0,
     "root_decoder_modified": false,
     "verification_limit": "Current official-page field checks; no usable archive snapshot returned. No first worldwide launch or blanket human verification inferred."
+  },
+  "source_notes_layout": {
+    "date": "2026-12-10",
+    "prefix_notes": "One closed group at bottom; model action before code explanations",
+    "model_details": "Watch specifications and module functions before source research; parts follow modules",
+    "availability_and_videos_visible": true,
+    "original_source_content_preserved": true,
+    "data_counts_unchanged": true,
+    "validation": "41 JavaScript source files and five focused layout regressions passed; actual beta/public renderer contracts passed"
   }
 }
