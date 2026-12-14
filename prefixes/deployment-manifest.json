@@ -1,7 +1,7 @@
 {
   "source_repository": "SEPULKRUM/casio-watch-specs",
-  "source_commit": "e92a4975d2ddda682d1db566b953e5ac130a5c14",
-  "beta_source_commit": "3834593337849f2fb1f965d9f78d789003497291",
+  "source_commit": "509158c9b2e5a1d3ece172b1b78dac891df7d373",
+  "beta_source_commit": "4061104769d8c837f74ea992c6f2e373e511329d",
   "destination": "https://sepulkrum.github.io/watch-code-decoder/prefixes/",
   "backup": "https://sepulkrum-casio-specs-beta.miniatureagave.chatgpt.site/",
   "individual_watch_identifiers": 30166,
@@ -12,14 +12,14 @@
     "app.mjs": "a6111578b7c72a11a63ab44bf0fd602787eafa3e6dbdf3e34371ba521d448388",
     "awg-m520ua.mjs": "79e3db2ab3451c427734a578b1c353e2486610351f39566d85ac0b4f608cee8e",
     "brand-emblem.svg": "83bd9517dc72df9d8cc459a58c0cd628af583e509aa9c413ce321248cfa2d7b3",
-    "build-info.json": "65f647d714849e6fde013e03c736a7fa990560b1a262ec9d61e22e8e03460cec",
+    "build-info.json": "386853440684d6f771c761dc0c15dc2bc96a5b65d3bb400c00197a32baedb4af",
     "catalog-1983-data.mjs": "e5611b5f1dc419060f36e42120e7182e0d4dada0368e988fdfb31324c796307a",
     "catalog-1983.mjs": "ce9a00ba7de06d9ccb6092c1622f77bb6a1d7e328b62f5cc62dfc313d33412b9",
     "catalog-2011-reference.mjs": "843b9e87ba7b132c6874f1ec215234fdb2af278879383812a82bff1f125de492",
     "catalog-batch-reference.mjs": "fd12edde44b7f6a23d0ad5a614520bc819699e5d7af878c4c3f80e0e9ac1daac",
-    "catalog.json": "54afe5459d06e7fb934521ffdc00f99fcdf46ad46c72f7d94c148d05dbf022da",
-    "catalog.json.gz.part-00": "89df539b56dc0daa31b5ce248d3d5e743b406bcf158d6ae488920361ed764826",
-    "catalog.json.gz.part-01": "22eba9c94aaa3a6f78ff22773b06f53b6759dc7d69140912600c8512b93d5084",
+    "catalog.json": "a856ba21fd47082966203175f486b8f64916dc668d7c7a222350445037578b00",
+    "catalog.json.gz.part-00": "5581cdc66f90c137ef93ffb32337d3c102aa1de663becb5d0a1d97ff4a7681a9",
+    "catalog.json.gz.part-01": "33d43090e31d44f3077493596d423bdf35e5926a453718ae8f93be0cac7badd8",
     "combined-reference.mjs": "3b26a4e28435f5cf94180024be15aac91c92f78da8773200058f295d546db94c",
     "core.mjs": "2289e95ee6887c8646a1625693041fae6d68ef252a881c869a0854a5174c7f58",
     "creator-videos.mjs": "71a538cc08037e3f8f12deda06b51db643e7ecfb1dce9aeca55e1752e0a5ec62",
@@ -58,26 +58,26 @@
     "prefix-data.mjs": "469fb952fcdf29c9e66d6a48b5e7c8a4977e0ff181bbcab9be76f55769f59f9a",
     "prefix-meanings.mjs": "36137eb262f7c73ca0d5eef0bca98a8c767cde7a1dc96bc27fed7319e5b7562d",
     "protrek-reference.mjs": "35318c3675115c0df1477603782d7b4cd89c71c1d7aa15ac34bd02499601c921",
-    "reconciliation-report.json": "60f619c3e249c827f30c70302f008c702bcf2ae3ab481d923bc7e997531dc71f",
+    "reconciliation-report.json": "6ab91e29ccd0d25d8ad320e80736187ad73742803515b0382a52914234e82e22",
     "regional-models.mjs": "d883cc3b3350be9d8d41b958de457e7369c474b46ecb58b2ce9e50823dd9dfc9",
     "research-pdfs-data.mjs": "dc67e28ba4f0a445d0ee4bd8cc0a1e6e4d64c666157561603aff957f9e0a7567",
     "research-prefix-data.mjs": "225bd87a4622b3edd8a6db1eac7fcb5e3e76be6a435ef16a7502a1f24b2a1e7e",
     "research/source-checks-2026-11-16.json": "b8b5855919ce1715cff26c6b20587b0c6718d67e10753a27ebb792c775d32f8b",
     "scoped-breakdown.mjs": "0c79f763c9698f58b580d8283e52aa5fd340bb7cbd4acb2b797ec13003aaac46",
-    "search-index.json": "dc7331464daf319e1bb1ad7ae7d04d249963faae9c03c1123cdda20fb4318696",
-    "search-index.json.gz": "ff5e8a5ec2492eef4d8ad404418f255f33a2a2ccaf15e74fb5042bb6cafdfee5",
+    "search-index.json": "63dad9eeb7fb8b35d9a3d61d0ca374dcad741508a6c1335124ca4c019383b7da",
+    "search-index.json.gz": "0ec7edad6c590ca07aa99ea4a916d3bdc3ada3c2b08712659edbc01487d5b24b",
     "series-interpretations.mjs": "bbc119d57638b90505ef0d452e30d1d260622bc4a67d32d6eefe795eec9b9968",
     "series-pdfs-data.mjs": "5cab520f7bc3f44346fef41a94a7b24cd4af11f30038f0efee1990ee7e1ec4d9",
     "special-variants-data.mjs": "bacfbe9269fe61e01912274b82368644705ce768db26f59f3a5b76b6447685a9",
     "specification-display.mjs": "362b318bd33442a18eb16d6f720a2c34f3b253eb60a1993510b405b1569173b1",
     "style.css": "c1ed9b6cf1d7098aa6dfdb9929e1bfca9149e10d9fa9052fb8ae879154816b2d",
-    "unified-models.csv": "ece1bf05e5684961b30c94b35fb1eca4fc21faebf24e8a0304de5a3f0e245155",
-    "unified-models.csv.gz": "8364f15e76f7d9e0806f68ad1862d6f64659b017e3af09ef24a7c922ba648eea",
+    "unified-models.csv": "657c01ccb31260f835ff3325d1632b12d99464c60da86a2e8e4a05142b8df447",
+    "unified-models.csv.gz": "34e1d01009340ff4a64dc8777366449554c1fdd8a98d52cc7e48530ef4bc04bd",
     "unified-search.mjs": "f7dcb1f624264cc855ed01dc116889c7405dcbfc61c079d0421fda85a993be9a",
     "variant-interpretations.mjs": "65eee0ee326d5be8c36475811c1435a5b14f658eb835ac398b312a0f34c5e7c0",
     "video-families.mjs": "98cc42902c24503e160fa66b2d188854bf993f6e9998f3f6d8368d97b6081402",
-    "watches.csv": "956065a1b9c9c4a08994d6f5fe7fad0d888d7b4378e6937ae4b9b9bdad33d818",
-    "watches.csv.gz": "9840d0b75674aa581712fba237076a0fe8f578e412734ed2f56b4d7f97527957",
+    "watches.csv": "50aa238ac1fc3f2a2631feb6e06f8ac9e2fe1de7911c09b52802522e76111c14",
+    "watches.csv.gz": "66d7463818cc1f7296d35b2cdb43358246de277b49c4e0aaaf8f5768ddffe25f",
     "watchnavi-reference.mjs": "ecf17e595a422767d8ec87db498c6f972d4d2b45607c73a02fce1fcfdd03736d",
     "watchnavi-search.mjs": "e8194ca938d514a5be09281cc4171bc40cf6b50a9eccc2543bffb6a20fadc8a8",
     "worldwide-data.mjs": "31d88a8194f0af049d56ceb2b6e97963bc34743446628d76fc60f07320f45694",
@@ -101,7 +101,10 @@
     "tests/novdec2026.test.mjs": "150741fa219c75e2185a7b10f64804ea4e76db8f30e7322b2e0491be3803c8fd",
     "novdec2026-data.mjs": "37675c042b99a4ee1358311e24fc4e3015bb4f5ad7196cb9b12cc4aa2f776e72",
     "novdec2026.mjs": "dee707683470ce4a4bc65c6e594c3636442c4f49cd2ddd857b4dcde6f7898360",
-    "tests/source-notes-layout.test.mjs": "6a88a112d8329f463caee0d83c1e7148437c71f5be016179292a1a96dfb428f4"
+    "tests/source-notes-layout.test.mjs": "6a88a112d8329f463caee0d83c1e7148437c71f5be016179292a1a96dfb428f4",
+    "research/priority-square-archive-cross-check-2026-12-07.json": "d027aac39c78659fdcbed23c5ee5b942f3226ae6deacd8f8fec6f9be40742007",
+    "research/priority-square-archive-source-checks-2026-12-07.json": "ea678a0f90dfd41bbd2b9ede146314c34cecf6db12ed4ae608bbf5766db33842",
+    "tests/priority-squares.test.mjs": "848692e804f969efa0d4a6da7e7f915c1862f604230cce2096f92e2eaaf40c99"
   },
   "public_overrides": [
     "Removed the beta badge and changed the initial status to Public reference. Backup beta remains unchanged.",
@@ -132,7 +135,8 @@
     "Move clean base references with indexed color-specific children into family context instead of extra watch rows. Consolidate owner-reported DW-5200 duplicate spellings and scoped reference-only vintage A spellings against canonical heritage references, preserving original evidence and genuine colors. Use precise identifier matching for model-number queries to avoid shared-source-note false matches. Add exact owner-provided Casio support fallbacks without promoting specs. Preserve raw IDs, source facts, regional grouping, root decoder and bulk base artifacts.",
     "Publish archived Shriro/Casio Australia heritage evidence: add exact Australian identifier GMWB5000SS-2D with six pending archive-supported fields, retain DW5000C and 5600 family history as scoped context, and leave all unsupported technical specifications pending.",
     "Publish archived Casio international evidence for exact GMW-B5000SS-2 dimensions, weight, materials, glass, 200-metre rating, bezel finish and module 3539; keep GMWB5000SS-2D separate with no inferred fields.",
-    "Serve the complete catalog, unified search index and CSV snapshots as public gzip assets, with small manifest files at the previous dataset paths. The interface decompresses the browser-required JSON locally; Refresh data remains an uncompressed research-main fallback."
+    "Serve the complete catalog, unified search index and CSV snapshots as public gzip assets, with small manifest files at the previous dataset paths. The interface decompresses the browser-required JSON locally; Refresh data remains an uncompressed research-main fallback.",
+    "Promote 48 automated cross-checked physical fields for six exact archived Casio square variants: GW-M5610U-1B, GW-M5610U-1C, GW-M5610U-2, GW-M5610UBC-1, GW-5000HS-1 and GW-5000HS-7. Preserve exact band and weight differences, normalize verified Japanese values to English, and do not inherit Color, release dates or physical facts from siblings."
   ],
   "ui_notes_source_commit": "8ffd8c52f7eb1c2fe0bab4798638b76ce8286cf6",
   "base_individual_watch_identifiers": 29148,
@@ -345,7 +349,7 @@
     "missing_applications": 0,
     "scope": "Supplied model tokenizations, owner/community prefixes, guide examples and PDF contexts. Unknown and historically ambiguous meanings retain scope; no official universal acronym key is claimed."
   },
-  "validation": "214 Python tests passed; all 32 JavaScript test files passed; deterministic build check and public deployment checks passed.",
+  "validation": "238 Python tests; 243 research JavaScript tests; 59 public JavaScript tests; deterministic research build; zero eligible omissions; private Site version 82 deployed owner-only.",
   "g2300b_update": {
     "model": "G-2300B-1V",
     "alias": "G2300B-1V",
@@ -404,7 +408,7 @@
     "source_document": "G-B001 2023 Complete_Code_Breakdown and Specifications.pdf",
     "casio_cataloged_editions": 6,
     "documented_watch_references": 12,
-    "reported_collaboration_reference": "G-B001BE \u2014 uncertain; full suffix unresolved",
+    "reported_collaboration_reference": "G-B001BE — uncertain; full suffix unresolved",
     "research_segments": "G / B / 001 / MV / A-B-E / color / JR; RG and SF remain grouped theme segments",
     "official_variants": "MVA, MVB and MVE retained as complete manufacturer strings",
     "weight_groups_g": {
@@ -480,7 +484,7 @@
       "JR"
     ],
     "release_scope": "SFJ announcement 2026-06-04; announced release 2026-06-05; Japan MSRP JPY 29700 including tax. Not an independently verified worldwide first-sale date.",
-    "research": "Tenth G-SHOCK \u00d7 SFJ collaboration; exact MIP/surf/Bluetooth/training claims and recycled-paper packaging. No module number, dimensions, weight or other undisclosed physical facts inferred.",
+    "research": "Tenth G-SHOCK × SFJ collaboration; exact MIP/surf/Bluetooth/training claims and recycled-paper packaging. No module number, dimensions, weight or other undisclosed physical facts inferred.",
     "prefix_rule": "GBX stays intact across parsed references; G/B/X expansions unverified and platform features must be checked by exact model. SFJ stays intact for the documented collaboration.",
     "verification": "Owner-supplied research; archive verification pending. No verified fields promoted by the PDF title.",
     "publication": "Bounded data addenda preserve the working compressed-data loader, base datasets, root case-back decoder, beta image policy and unrelated functionality.",
@@ -597,5 +601,21 @@
     "original_source_content_preserved": true,
     "data_counts_unchanged": true,
     "validation": "41 JavaScript source files and five focused layout regressions passed; actual beta/public renderer contracts passed"
+  },
+  "priority_square_archive_cross_check": {
+    "date": "2026-12-14",
+    "source_commit": "509158c9b2e5a1d3ece172b1b78dac891df7d373",
+    "models": [
+      "GW-5000HS-1",
+      "GW-5000HS-7",
+      "GW-M5610U-1B",
+      "GW-M5610U-1C",
+      "GW-M5610U-2",
+      "GW-M5610UBC-1"
+    ],
+    "checked_fields_per_model": 8,
+    "verified_field_count": 48,
+    "review": "Automated exact-page archive cross-check; no human audit claimed.",
+    "scope": "Exact archived Casio Japan product pages only. No sibling inheritance; Color and release dates remain pending where the snapshots do not establish them."
   }
 }
