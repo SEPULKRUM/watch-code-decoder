@@ -1,13 +1,15 @@
 {
-  "asset_version": "priority-squares-20261214",
+  "asset_version": "module3525-20261210",
   "search_index_sha256": "8f2120edbc23441ca5cbdb85b610234832a55f1f7d139d884169c75e058919cb",
   "reconciliation_sha256": "4a5bb740c53f3c4be0d3763b73f592acd8323b47cee26eb90177738d3d24474b",
   "individual_watch_identifiers": 30073,
-  "public_revision": "priority-squares-archive-20261214",
+  "public_revision": "module3525-20261210",
   "snapshot_date": "2026-11-30",
   "composite_updated_on": "2026-12-14",
-  "composite_watch_identifiers": 30166,
-  "composite_watch_groups": 29393,
-  "source_commit": "509158c9b2e5a1d3ece172b1b78dac891df7d373",
-  "layout_updated_on": "2026-12-10"
+  "composite_watch_identifiers": 30184,
+  "composite_watch_groups": 29399,
+  "source_commit": "31ae3a51ef96985f388a41592d01f54a65f87a1c",
+  "layout_updated_on": "2026-12-10",
+  "module3525_updated_on": "2026-12-10",
+  "base_source_commit": "509158c9b2e5a1d3ece172b1b78dac891df7d373"
 }

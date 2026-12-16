@@ -1,5 +1,5 @@
-import {officialCasioLinks} from './official-casio-links-data.mjs?v=novdec2026-uk-20261209';
-import {regionalReferenceRoot} from './regional-models.mjs?v=novdec2026-uk-20261209';
+import {officialCasioLinks} from './official-casio-links-data.mjs?v=module3525-20261210';
+import {regionalReferenceRoot} from './regional-models.mjs?v=module3525-20261210';
 const domains=['casio.com','casio.jp','casio.co.jp','casio.com.cn','casio-europe.com'];
 export function officialCasioUrl(raw){try{const u=new URL(raw);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&domains.some(d=>u.hostname===d||u.hostname.endsWith('.'+d))?u.href:null}catch{return null}}
 export function casioReferenceKey(id){return regionalReferenceRoot(String(id||'').trim().toUpperCase()).replace(/[^A-Z0-9]/g,'')}

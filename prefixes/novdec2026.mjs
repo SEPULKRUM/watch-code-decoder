@@ -1,7 +1,7 @@
-import {novdec2026} from './novdec2026-data.mjs?v=novdec2026-uk-20261209';
-import {applyCatalog1983} from './catalog-1983.mjs?v=novdec2026-uk-20261209';
-import {moduleIds} from './core.mjs?v=novdec2026-uk-20261209';
-import {familyForModel} from './family-classification.mjs?v=novdec2026-uk-20261209';
+import {novdec2026} from './novdec2026-data.mjs?v=module3525-20261210';
+import {applyCatalog1983} from './catalog-1983.mjs?v=module3525-20261210';
+import {moduleIds} from './core.mjs?v=module3525-20261210';
+import {familyForModel} from './family-classification.mjs?v=module3525-20261210';
 export {novdec2026};
 
 const compact=value=>String(value||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
